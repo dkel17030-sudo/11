@@ -1,0 +1,17 @@
+import random
+
+def guess_color():
+    colors = ["红", "蓝", "黄", "绿", "紫", "橙"]
+    answer = random.choice(colors)
+    print("猜颜色小游戏！可选颜色: 红 蓝 黄 绿 紫 橙")
+
+    while True:
+        guess = input("请输入你猜的颜色: ").strip()
+        if guess == answer:
+            print(f"恭喜你，猜对了！答案是 {answer}")
+            break
+        else:
+            print("猜错了，再试一次！")
+
+if __name__ == "__main__":
+    guess_color()
